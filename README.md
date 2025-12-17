@@ -1,2 +1,26 @@
-# Student-Performance-Analyzer
-Student Performance Analyzer This project is a Python-based application that demonstrates the use of fundamental data structures and algorithms to analyze student performance. It processes student names and marks, computes statistical insights such as averages and top scores, sorts records efficiently, and provides  clear grade distribution summary
+# Student Performance Analyzer
+
+## Description
+A Python-based program that analyzes student academic performance using basic data structures and algorithms.
+
+## Features
+- Stores student names and marks
+- Calculates average marks
+- Identifies top performer
+- Sorts students by score
+- Generates grade distribution
+
+## Data Structures Used
+- Lists
+- Dictionaries (Hash Maps)
+
+## Algorithms
+- Sorting
+- Aggregation
+
+## Time Complexity
+- O(n) for analysis
+- O(n log n) for sorting
+
+## Learning Outcome
+Improved understanding of data handling, problem-solving, and algorithmic thinking.
